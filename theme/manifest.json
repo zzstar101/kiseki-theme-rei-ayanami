@@ -1,0 +1,38 @@
+{
+  "$schema": "https://kisekiterm.dev/schemas/manifest.v1.schema.json",
+  "schemaVersion": 1,
+  "id": "rei-ayanami",
+  "name": "Rei Ayanami",
+  "nameI18n": {
+    "en": "Rei Ayanami",
+    "zh": "绫波丽"
+  },
+  "subtitle": "零号機 绫波丽 · 雪瓷蓝墨线稿、绯红星瞳与 EVA 明朝体",
+  "subtitleI18n": {
+    "zh": "零号機 绫波丽 · 雪瓷蓝墨线稿、绯红星瞳与 EVA 明朝体",
+    "en": "Rei Ayanami · Porcelain cobalt line-art, crimson gaze & EVA Mincho light theme"
+  },
+  "version": "1.0.0",
+  "appearance": "light",
+  "category": "universal",
+  "tunedFor": ["claude-code", "opencode", "codex", "pi"],
+  "pairedTheme": null,
+  "tags": ["anime", "evangelion", "rei", "light", "cobalt", "live-shader", "coding-agent"],
+  "authors": [
+    { "name": "zzstar101", "url": "https://github.com/zzstar101" }
+  ],
+  "license": "MIT",
+  "creditsFile": "CREDITS.md",
+  "layers": ["palette", "syntax", "ui", "markdown", "agent", "atmosphere", "typography", "overrides"],
+  "minEngineVersion": "2.0.0",
+  "preview": "previews/preview.png",
+  "previews": {
+    "terminal": "previews/preview.png",
+    "agent": "previews/agent.png"
+  },
+  "provenance": {
+    "wallpaperOrigin": "licensed",
+    "shaderOrigin": "original",
+    "sourceRepo": "https://github.com/zzstar101/kiseki-theme-rei-ayanami"
+  }
+}
